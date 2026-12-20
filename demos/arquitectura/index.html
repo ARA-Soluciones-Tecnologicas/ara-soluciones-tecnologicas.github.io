@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Linde Arquitectura · Portafolio | Demo de ARA</title>
+  <meta name="description" content="Tres proyectos de arquitectura e interiores de Linde, estudio ficticio de San Luis Potosí. Demo del paquete Esencial de ARA.">
+  <link rel="icon" href="media/linde.svg">
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="galeria.js"></script>
+</head>
+<body>
+  <main>
+    <section class="galeria" id="proyectos" aria-label="Proyectos seleccionados" aria-roledescription="carrusel">
+      <img class="foto" src="media/casa.webp" alt="Patio de Casa Tierra con un olivo y un espejo de agua frente a la fachada de tierra compactada." fetchpriority="high">
+      <header>
+        <a class="firma" href="#proyectos" aria-label="Linde Arquitectura, inicio">
+          <img src="media/linde.svg" alt="" width="44" height="44">
+          <span>Linde<small>Arquitectura</small></span>
+        </a>
+        <nav aria-label="Principal">
+          <button id="indice"><svg width="14" height="14" viewBox="0 0 14 14" fill="currentColor" aria-hidden="true"><path d="M0 0h6v6H0zm8 0h6v6H8zM0 8h6v6H0zm8 0h6v6H8z"/></svg>Proyectos</button>
+          <a href="#estudio">Estudio</a>
+          <a class="contacto" href="#contacto">Contacto <span aria-hidden="true">↗</span></a>
+        </nav>
+      </header>
+      <div class="inferior">
+        <div aria-live="polite" aria-atomic="true">
+          <p class="rotulo" id="lugar">San Luis Potosí, México &nbsp; / &nbsp; 2025</p>
+          <h1>Casa Tierra</h1>
+        </div>
+        <button id="ficha">Ver proyecto <span aria-hidden="true">↗</span></button>
+        <div class="mandos">
+          <span id="actual">01</span><span class="linea"></span><span>03</span>
+          <button aria-label="Proyecto anterior" id="anterior">←</button>
+          <button aria-label="Proyecto siguiente" id="siguiente">→</button>
+        </div>
+      </div>
+    </section>
+    <section id="estudio">
+      <h2 class="rotulo">El estudio</h2>
+      <div>
+        <h3>La luz decide dónde empieza la casa.</h3>
+        <p>Somos un estudio de arquitectura e interiores en San Luis Potosí. Antes de trazar un muro, pasamos un día en el terreno. Observamos por dónde entra el sol, qué se escucha y hacia dónde vale la pena mirar.</p>
+        <p>Diseñamos viviendas y espacios comerciales, desde los primeros bocetos hasta la supervisión de obra.</p>
+      </div>
+    </section>
+    <section id="contacto">
+      <h2 class="rotulo">Contacto</h2>
+      <div>
+        <h3>Hablemos de tu espacio.</h3>
+        <p>Linde es un estudio ficticio. Si te gustaría mostrar tu trabajo con un portafolio como este, cuéntaselo a ARA.</p>
+        <a class="escribir" data-contacto href="../../paquetes.html?demo=arquitectura#contacto">Contactar a ARA <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer><span>Demo de ARA Soluciones Tecnológicas</span>
+        <a data-inicio href="../../index.html#demos">Todas las demos ↗</a>
+        <a data-contacto href="../../paquetes.html?demo=arquitectura#contacto">Quiero un sitio así ↗</a></footer>
+
+  <dialog id="obras" aria-labelledby="titulo-obras">
+    <form method="dialog"><h2 id="titulo-obras">Proyectos</h2><button aria-label="Cerrar">×</button></form>
+    <div class="lista"></div>
+  </dialog>
+  <dialog id="detalle" aria-labelledby="titulo-obra">
+    <form method="dialog"><h2 id="titulo-obra"></h2><button aria-label="Cerrar">×</button></form>
+    <img src="media/casa.webp" alt="" class="mini">
+    <p class="datos"></p>
+    <p class="texto"></p>
+  </dialog>
+</body>
+</html>

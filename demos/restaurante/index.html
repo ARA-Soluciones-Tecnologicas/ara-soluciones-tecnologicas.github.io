@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Rizo · Trattoria | Demo de ARA</title>
+  <meta name="description" content="Pasta fresca en San Luis Potosí. Descubre el menú y prueba la reserva de mesa en un restaurante ficticio creado por ARA.">
+  <link rel="icon" href="media/rizo.svg">
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="mesa.js"></script>
+</head>
+<body id="inicio">
+  <header>
+    <a class="marca" href="#inicio" aria-label="Rizo, inicio"><img src="media/rizo.svg" width="50" height="50" alt="">Rizo</a>
+    <nav aria-label="Principal"><a href="#menu">La carta</a><a href="#horarios">Horarios</a></nav>
+    <button class="boton reservar">Reservar mesa <span aria-hidden="true">↗</span></button>
+  </header>
+  <main>
+    <section class="portada" aria-labelledby="titulo">
+      <div class="bienvenida">
+        <p class="rotulo">Trattoria &nbsp;✳&nbsp; San Luis Potosí</p>
+        <h1 id="titulo">Pasta<br><em>sin prisa.</em></h1>
+        <p>Amasamos cada mañana y servimos al centro. Solo falta decidir con quién vas a compartir.</p>
+        <a class="boton" href="#menu">Ver la carta <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="plato">
+        <img class="pasta" src="media/pasta.webp" width="1122" height="1402" alt="Rigatoni al pomodoro con albahaca fresca y parmesano sobre un mantel de cuadros rojos." fetchpriority="high">
+        <img class="sello" src="media/sello.svg" alt="Pasta fresca hecha a mano" width="160" height="160">
+      </div>
+    </section>
+    <div aria-hidden="true" class="cinta"><span>Ravioli</span> ✳ <span>Rigatoni</span> ✳ <span>Tagliatelle</span> ✳ <span>Tiramisú</span> ✳ <span>Affogato</span></div>
+    <section id="menu">
+      <p class="rotulo">✳ &nbsp; De nuestra cocina &nbsp; ✳</p>
+      <h2>La carta</h2>
+      <div class="filtros" role="group" aria-label="Categorías del menú">
+        <button aria-pressed="false" aria-controls="entradas">Entradas</button>
+        <button aria-pressed="true" aria-controls="pastas">Pastas</button>
+        <button aria-pressed="false" aria-controls="postres">Postres</button>
+      </div>
+      <div class="carta" aria-live="polite">
+        <div id="entradas" hidden>
+          <article><h3>Focaccia de romero</h3><b>$95</b><p>Pan de la casa, aceite de oliva y sal de Colima.</p></article>
+          <article><h3>Burrata con jitomate</h3><b>$175</b><p>Jitomates rostizados, albahaca y vinagre balsámico.</p></article>
+          <article><h3>Arancini</h3><b>$135</b><p>Croquetas de risotto, mozzarella y salsa de tomate.</p></article>
+        </div>
+        <div id="pastas">
+          <article><h3>Rigatoni al pomodoro</h3><b>$195</b><p>Jitomate a fuego lento, parmesano y albahaca fresca.</p></article>
+          <article><h3>Ravioli de ricotta</h3><b>$225</b><p>Espinaca, mantequilla dorada, salvia y limón amarillo.</p></article>
+          <article><h3>Tagliatelle al ragú</h3><b>$255</b><p>Carne de res cocida en vino tinto, zanahoria y apio.</p></article>
+        </div>
+        <div id="postres" hidden>
+          <article><h3>Tiramisú</h3><b>$110</b><p>Bizcocho de café, mascarpone y cacao amargo.</p></article>
+          <article><h3>Panna cotta</h3><b>$95</b><p>Vainilla de Papantla y compota de fresas.</p></article>
+          <article><h3>Affogato</h3><b>$85</b><p>Helado de vainilla con un espresso recién hecho.</p></article>
+        </div>
+      </div>
+      <p class="nota">Precios de muestra en pesos mexicanos.</p>
+    </section>
+    <section id="horarios">
+      <div><p class="rotulo">San Luis Potosí, México</p><h2>¡A la mesa!</h2></div>
+      <div>
+        <p>Martes a sábado &nbsp; 13:00 – 22:00</p>
+        <p>Domingo &nbsp; 13:00 – 18:00</p>
+        <p>Lunes descansamos.</p>
+        <button class="boton reservar">Reservar mesa <span aria-hidden="true">↗</span></button>
+      </div>
+    </section>
+  </main>
+  <footer><span>Demo de ARA Soluciones Tecnológicas</span>
+        <a data-inicio href="../../index.html#demos">Todas las demos ↗</a>
+        <a data-contacto href="../../paquetes.html?demo=restaurante#contacto">Quiero un sitio así ↗</a></footer>
+
+  <dialog aria-labelledby="titulo-reserva" aria-describedby="aviso">
+    <button aria-label="Cerrar" class="cerrar">×</button>
+    <p class="rotulo">Rizo &nbsp;✳&nbsp; Demo</p>
+    <h2 id="titulo-reserva">Tu mesa</h2>
+    <p id="aviso">Esta reserva es una simulación. No se envía a ningún restaurante.</p>
+    <form id="reserva">
+      <label>Personas
+        <select name="personas">
+          <option value="1">1 persona</option><option value="2" selected>2 personas</option>
+          <option value="3">3 personas</option><option value="4">4 personas</option>
+          <option value="5">5 personas</option><option value="6">6 personas</option>
+        </select>
+      </label>
+      <label>Fecha<select name="fecha" required></select></label>
+      <fieldset><legend>Horarios disponibles</legend><div class="horas"></div></fieldset>
+      <button type="submit" class="boton">Simular reserva <span aria-hidden="true">→</span></button>
+    </form>
+    <div id="resultado" hidden>
+      <p role="status"></p>
+      <button class="boton" id="cambiar">Cambiar selección</button>
+    </div>
+  </dialog>
+</body>
+</html>

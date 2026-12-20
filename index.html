@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ARA diseña páginas web a medida. Prueba un portafolio, un cotizador y un sistema de reservas y elige el paquete para tu proyecto.">
+    <title>ARA | Diseño y desarrollo web</title>
+    <link rel="icon" href="Recursos/assets/Isotipo.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/sitio.css">
+    <link rel="stylesheet" href="css/index_css.css">
+    <script defer src="demos.js"></script>
+</head>
+<body>
+    <header id="portada" class="portada fondo-ara">
+        <div class="contenedor portada_composicion">
+            <div class="portada_contenido entrada">
+                <img class="portada_marca" src="Recursos/assets/Logo.svg" alt="ARA" width="1125" height="468">
+                <h1>Soluciones<br>tecnológicas<span>.</span></h1>
+                <p>Aquí empieza tu próxima página web.</p>
+                <div class="portada_enlaces">
+                    <a href="#demos" class="portada_flecha">Explorar las 3 demos <span aria-hidden="true">↓</span></a>
+                    <a href="paquetes.html#paquetes">Ver paquetes <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+            <section class="muestra entrada" aria-label="Vista previa de las demos">
+                <div class="muestra_barra">
+                    <img src="Recursos/assets/Isotipo.svg" alt="" width="424" height="336">
+                    <span>Diseño web a medida</span>
+                    <span id="numero">01 / 03</span>
+                </div>
+                <a id="vista" href="demos/arquitectura/index.html">
+                    <img src="Recursos/linde.webp" alt="" width="960" height="600">
+                    <span aria-live="polite">Linde Arquitectura ↗</span>
+                </a>
+                <div class="controles" hidden>
+                    <button type="button" aria-label="Demo anterior">←</button>
+                    <button type="button" aria-label="Demo siguiente">→</button>
+                </div>
+            </section>
+        </div>
+    </header>
+    <div id="servicios">
+        <nav class="navegacion" aria-label="Navegación principal">
+            <div class="contenedor navegacion_interior">
+                <a href="#portada" aria-label="Volver al inicio">
+                    <img src="Recursos/assets/Isotipo.svg" alt="" width="424" height="336">
+                </a>
+                <a href="#demos">Demos</a>
+                <a href="paquetes.html#paquetes">Paquetes</a>
+                <a href="paquetes.html#contacto">Contacto</a>
+            </div>
+        </nav>
+        <main id="demos" class="contenedor seccion" aria-labelledby="titulo-servicios">
+            <div class="servicios_titulo aparecer">
+                <h2 class="titulo-seccion" id="titulo-servicios">¿Qué quieres lograr con tu sitio web?</h2>
+                <p>Prueba estas tres demos de negocios ficticios y descubre qué paquete se adapta a tu proyecto.</p>
+            </div>
+            <div class="servicios_informacion">
+                <article class="servicios_bloque">
+                    <a class="demo" href="demos/arquitectura/index.html">
+                        <img src="Recursos/linde.webp" width="960" height="600" alt="">
+                        <span>Linde Arquitectura <b aria-hidden="true">↗</b></span>
+                    </a>
+                    <h3>Darme a conocer</h3>
+                    <p>Recorre tres proyectos y abre sus fichas. Así puedes presentar tu trabajo en una sola página.</p>
+                    <a class="plan" href="paquetes.html#esencial">Ver paquete Esencial <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="servicios_bloque">
+                    <a class="demo" href="demos/contabilidad/index.html">
+                        <img src="Recursos/saldo.webp" width="960" height="600" alt="">
+                        <span>Saldo Contabilidad <b aria-hidden="true">↗</b></span>
+                    </a>
+                    <h3>Conseguir clientes</h3>
+                    <p>Arma un plan contable y descarga la cotización. Tus clientes pueden comparar servicios antes de escribirte.</p>
+                    <a class="plan" href="paquetes.html#profesional">Ver paquete Profesional <span aria-hidden="true">→</span></a>
+                </article>
+
+                <article class="servicios_bloque">
+                    <a class="demo" href="demos/restaurante/index.html">
+                        <img src="Recursos/rizo.webp" width="960" height="600" alt="">
+                        <span>Rizo Trattoria <b aria-hidden="true">↗</b></span>
+                    </a>
+                    <h3>Automatizar tareas</h3>
+                    <p>Explora la carta y simula una reserva. Prueba cómo cambia la disponibilidad según el día y el tamaño del grupo.</p>
+                    <a class="plan" href="paquetes.html#avanzado">Ver paquete Avanzado <span aria-hidden="true">→</span></a>
+                </article>
+            </div>
+            <div class="servicios_acciones">
+                <a href="paquetes.html#contacto" class="boton">Cuéntanos qué tienes en mente <span aria-hidden="true">↗</span></a>
+            </div>
+        </main>
+        <footer class="pie">
+            <div class="contenedor pie_contenido">
+                <img src="Recursos/assets/Logo.svg" alt="ARA" width="1125" height="468" loading="lazy">
+                <a href="paquetes.html">Paquetes y contacto <span aria-hidden="true">↗</span></a>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>

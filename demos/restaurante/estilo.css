@@ -1,0 +1,100 @@
+@font-face{font-family:Fraunces;src:url(media/fraunces.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(media/fraunces-i.woff2);font-weight:100 900;font-style:italic;font-display:swap}
+@font-face{font-family:DM;src:url(media/dm-sans.woff2);font-weight:100 1000;font-display:swap}
+:root { --rojo:#b52514; --papel:#fff6df; --verde:#184a35; --margen:clamp(20px,5.2vw,110px) }
+* { box-sizing:border-box }
+body,h1,h2,h3,p { margin:0 }
+body { color:var(--rojo); background:var(--papel); font:550 17px/1.5 DM,Arial,sans-serif }
+button,a,select { text-decoration:none; font:inherit; color:inherit; cursor:pointer }
+button { border:none; background:transparent; padding:0 }
+:focus-visible { outline:3px solid currentColor; outline-offset:4px }
+header,.marca,nav,.boton,.cinta,.filtros,footer { display:flex; align-items:center }
+header { justify-content:space-between; padding:18px var(--margen); border-bottom:2px solid }
+.marca { font:900 54px/.95 Fraunces,Georgia,serif; letter-spacing:-.08em; gap:5px; font-variation-settings:"SOFT" 90 }
+nav { gap:40px; font-weight:750 }
+nav a:hover,footer a:hover { text-decoration:underline; text-underline-offset:6px }
+.boton { justify-content:center; gap:28px; padding:15px 26px; background:var(--rojo); color:var(--papel); font-weight:800; border-radius:50px; border:2px solid transparent }
+.boton span { font:22px/1 system-ui }
+header .boton { padding:11px 22px; gap:14px; font-size:16px }
+.boton:hover { background:var(--verde) }
+.portada { display:grid; grid-template-columns:52% 48%; min-height:clamp(570px,calc(100svh - 165px),920px) }
+.bienvenida { display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:60px 15px }
+.rotulo { font-size:13px; line-height:1.3; font-weight:850; letter-spacing:.14em; text-transform:uppercase }
+h1,h2,h3,.cinta span { font-family:Fraunces,Georgia,serif; font-variation-settings:"SOFT" 80; line-height:1; letter-spacing:-.06em }
+h1 { font-size:clamp(90px,10.8vw,188px); line-height:.84; margin:.28em 0 .22em; font-weight:850 }
+em { font-weight:650; font-size:.77em; word-spacing:.08em; letter-spacing:-.045em }
+h1+p { max-width:34ch; padding-inline:12px; font-size:clamp(16px,1.36vw,22px); color:#4e2519; text-wrap:balance }
+.bienvenida .boton { margin-top:32px }
+.plato { position:relative }
+.pasta { position:absolute; width:100%; height:100%; object-fit:cover }
+.sello { position:absolute; width:clamp(102px,10.8vw,185px); height:auto; top:10%; left:0; transform:translateX(-48%) rotate(-14deg) }
+.cinta { padding:20px 4vw; justify-content:space-around; gap:2vw; background:var(--rojo); color:var(--papel); font-size:clamp(24px,2.8vw,48px); line-height:1 }
+.cinta span { font-size:.85em; letter-spacing:-.03em; font-weight:650; font-style:italic }
+#menu { padding:clamp(70px,8vw,150px) var(--margen); text-align:center }
+h2 { font-size:clamp(56px,7.4vw,120px); font-weight:800; margin-top:18px }
+.filtros { justify-content:center; gap:8px; margin:34px 0 }
+.filtros button { border:1px solid; border-radius:30px; padding:10px 24px; font-weight:750 }
+.filtros [aria-pressed="true"] { color:var(--papel); background:var(--rojo); border-color:var(--rojo) }
+.filtros [aria-pressed="false"]:hover { background:#ffe4c1 }
+.carta { max-width:790px; margin:auto; text-align:left }
+article { display:grid; grid-template-columns:1fr auto; gap:7px 12px; border-top:1px dashed; padding:24px 0 }
+h3 { font-size:clamp(23px,2.2vw,34px); letter-spacing:-.035em }
+article p { grid-column:1/-1; color:#4e2519 }
+article b { font-size:20px }
+.nota { font-size:14px; margin-top:20px }
+#horarios,footer { background:var(--verde); color:var(--papel) }
+#horarios { display:flex; flex-wrap:wrap; justify-content:space-evenly; align-items:center; gap:36px; padding:80px var(--margen); font-size:19px }
+#horarios .boton { margin-top:24px; background:var(--papel); color:var(--verde) }
+#horarios .boton:hover { background:#ffe4c1 }
+footer { flex-wrap:wrap; padding:25px var(--margen); gap:14px 28px; border-top:1px solid #fff6df66; font-size:14px }
+footer span { margin-right:auto }
+
+/* Reserva de muestra */
+body:has(dialog[open]) { overflow:hidden }
+dialog { width:min(470px,92%); color:var(--rojo); background:var(--papel); border:0; border-radius:24px; padding:clamp(24px,4vw,40px) }
+dialog::backdrop { background:#370e09aa; backdrop-filter:blur(5px) }
+.cerrar { position:absolute; right:18px; top:14px; width:42px; height:42px; font-size:30px }
+dialog h2 { font-size:clamp(36px,5vw,54px); margin-bottom:14px }
+#aviso { font-size:15px; color:#4e2519 }
+form>label,fieldset { display:block; margin:20px 0; font-weight:750; border:0; min-width:0; padding:0 }
+select { display:block; width:100%; background:transparent; border:1px solid; border-radius:12px; padding:12px; font-weight:550; margin-top:6px }
+.horas { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:8px }
+.horas label { cursor:pointer; text-align:center; border:1px solid; border-radius:14px; padding:10px 0; position:relative }
+.horas input { position:absolute; opacity:0; inset:0; width:100%; height:100%; margin:0; cursor:pointer }
+.horas label:has(:checked) { background:var(--verde); color:white }
+.horas label:focus-within { outline:2px solid var(--verde); outline-offset:2px }
+dialog .boton { width:100%; padding:12px; margin-top:24px }
+#resultado p { margin-top:22px; font:650 25px/1.25 Fraunces,serif; color:var(--verde) }
+@media(max-width:820px) {
+  header { padding-block:14px }
+  .marca { font-size:40px }
+  .marca img { width:37px; height:37px }
+  nav { display:none }
+  header .boton { padding:10px 15px; font-size:14px; gap:7px }
+  .portada { display:block }
+  .bienvenida { padding:52px 12px 68px }
+  h1 { font-size:clamp(85px,21vw,145px); margin:.3em 0 }
+  .rotulo { font-size:11px }
+  .bienvenida .boton { margin-top:24px; padding:12px 22px }
+  .plato { height:clamp(350px,96vw,540px) }
+  .sello { top:0; left:auto; right:4%; transform:translateY(-40%) rotate(14deg); width:clamp(98px,22vw,145px) }
+  .cinta span:nth-last-child(-n+2) { display:none }
+  .cinta { font-size:0 }
+  .cinta span { font-size:clamp(18px,4.5vw,30px) }
+  .filtros button { padding:10px 14px; font-size:15px }
+  #horarios { text-align:center; flex-direction:column }
+  #horarios .boton { margin-inline:auto }
+  footer span { width:100% }
+}
+@media(max-width:380px) {
+  .marca img { display:none }
+  .filtros button { padding-inline:10px; font-size:14px }
+  .sello { width:80px }
+}
+@media(prefers-reduced-motion:no-preference) {
+  html { scroll-behavior:smooth }
+  .boton,.sello { transition:.4s ease }
+  .plato:hover .sello { rotate:22deg }
+  .carta>div { animation:entran .3s ease-out }
+  @keyframes entran { from { opacity:.3; transform:translateY(10px) } }
+}

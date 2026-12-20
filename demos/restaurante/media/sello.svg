@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <path id="letras" d="M80 80m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/>
+  </defs>
+  <circle cx="80" cy="80" r="74" fill="#184a35" stroke="#184a35" stroke-width="10" stroke-dasharray="3.74 11.76" stroke-linecap="round"/>
+  <text fill="#fff5d7" font-family="Arial,sans-serif" font-size="13" letter-spacing="2" font-weight="bold"><textPath href="#letras" textLength="351">PASTA FRESCA ✷ HECHA A MANO ✷ </textPath></text>
+  <g stroke="#fff5d7" stroke-width="2.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M75 68c-10-11-30-6-31 15-1 12 7 28 22 27 12 11 36 3 38-5 14-3 18-37-2-44-6-2-12-2-18 2m-16 5q-26 22 0 42M91 68q21 16 5 41"/>
+    <path d="M79 64q-2-13 7-21m-6 22c-4-11-11-11-20-13l13 12-16 7 18-2 7 9 2-11 16 4-12-9 8-10q-7 0-17 13Z" fill="#184a35"/>
+    <path d="M73 86v3m14-3v3M73 96q8 7 14-1"/>
+  </g>
+</svg>

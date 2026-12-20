@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Cotizador | Saldo · Demo de ARA</title>
+  <meta name="description" content="Servicios y cotizador de un despacho contable ficticio para independientes y pymes. Demo de ARA Soluciones Tecnológicas.">
+  <link rel="icon" href="media/saldo.svg">
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="cotizar.js"></script>
+</head>
+<body>
+  <header class="ancho">
+    <a class="logo" href="index.html"><img src="media/saldo.svg" width="40" height="40" alt="">saldo</a>
+    <nav aria-label="Principal">
+      <a href="index.html#servicios">Servicios</a>
+      <a href="index.html#dudas">Preguntas frecuentes</a>
+    </nav>
+    <a class="texto" href="index.html">← Inicio</a>
+  </header>
+  <main class="ancho cotizador">
+    <p class="etiqueta">Cotizador de muestra</p>
+    <h1>Calcula tu mensualidad.</h1>
+    <form id="plan">
+      <div class="opciones">
+        <fieldset>
+          <legend>¿Cómo trabajas?</legend>
+          <label><input type="radio" name="perfil" value="independiente" checked> Independiente</label>
+          <label><input type="radio" name="perfil" value="empresa"> Empresa</label>
+        </fieldset>
+        <label class="titulo" for="volumen">Facturas emitidas y recibidas al mes</label>
+        <select id="volumen" name="volumen">
+          <option value="0">Hasta 30 facturas</option>
+          <option value="450">De 31 a 80 facturas</option>
+          <option value="950">De 81 a 150 facturas</option>
+        </select>
+        <fieldset>
+          <legend>Servicios adicionales</legend>
+          <label><input type="checkbox" name="nomina"> Nómina de hasta 5 personas</label>
+          <label><input type="checkbox" name="sesion"> Sesión mensual de 45 minutos</label>
+        </fieldset>
+        <button type="reset" class="texto">Restablecer opciones</button>
+      </div>
+      <section class="resumen" aria-labelledby="titulo-resumen">
+        <h2 id="titulo-resumen">Tu plan mensual</h2>
+        <div aria-live="polite" aria-atomic="true">
+          <p class="total"><output id="total"></output> <small>MXN</small></p>
+          <ul id="conceptos"></ul>
+        </div>
+        <p>La cuota base incluye contabilidad y declaraciones mensuales. Precios ficticios. Esta simulación no contrata servicios ni envía información.</p>
+        <button type="button" class="boton" id="descargar">Descargar resumen <span aria-hidden="true">↓</span></button>
+        <noscript>Activa JavaScript para calcular tu plan.</noscript>
+      </section>
+    </form>
+  </main>
+  <footer>
+    <div class="ancho">
+      <span>Demo de ARA Soluciones Tecnológicas</span>
+        <a data-inicio href="../../index.html#demos">Todas las demos ↗</a>
+        <a data-contacto href="../../paquetes.html?demo=contabilidad#contacto">Quiero un sitio así ↗</a>
+    </div>
+  </footer>
+</body>
+</html>

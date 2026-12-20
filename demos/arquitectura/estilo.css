@@ -1,0 +1,88 @@
+@font-face{font-family:Manrope;src:url(media/manrope.woff2);font-weight:200 800;font-display:swap}
+@font-face{font-family:Bodoni;src:url(media/bodoni-moda.woff2);font-weight:400 900;font-display:swap}
+
+:root { --papel:#f6f3ec; --tinta:#221f1b; --margen:clamp(20px,5.2vw,100px) }
+* { box-sizing:border-box }
+body,h1,h2,h3,p { margin:0 }
+body { color:var(--tinta); background:var(--papel); font:500 16px/1.6 Manrope,sans-serif }
+button,a { color:inherit; text-decoration:none; font:inherit; cursor:pointer }
+button { border:0; padding:0; background:none }
+:focus-visible { outline:2px solid currentColor; outline-offset:5px }
+.galeria {
+  min-height:max(580px,100svh);
+  position:relative; isolation:isolate; display:flex; flex-direction:column; justify-content:space-between;
+  color:white; background:#25180f; padding:0 var(--margen) clamp(38px,8vh,110px);
+}
+.foto,.galeria::before { position:absolute; inset:0; width:100%; height:100%; z-index:-2; object-fit:cover }
+.galeria::before {
+  content:""; z-index:-1;
+  background:linear-gradient(#100c089c,transparent 31%,transparent 46%,#100c08ce),linear-gradient(70deg,#130e0a70,transparent 55%);
+}
+header,nav,.firma,.mandos,footer,form,#indice { display:flex; align-items:center }
+header { justify-content:space-between; padding:clamp(22px,4vh,50px) 0; border-bottom:1px solid #ffffff66 }
+.firma { gap:10px; font-size:35px; font-weight:600; line-height:1; letter-spacing:-.055em }
+.firma small { display:block; text-transform:uppercase; font:600 8px/2 Manrope,sans-serif; letter-spacing:.23em }
+nav { text-shadow:0 1px 5px #140b06aa; gap:clamp(22px,3.6vw,70px); font-size:15px; font-weight:600 }
+#indice { gap:10px }
+nav :is(a,button):hover,footer a:hover { text-decoration:underline; text-underline-offset:5px }
+.contacto { border:1px solid #fffc; border-radius:40px; padding:10px 20px }
+.contacto span { margin-left:8px }
+.inferior { display:grid; grid-template-columns:1fr auto; align-items:end; gap:22px }
+.inferior>div:first-child { grid-column:1/-1 }
+.rotulo,.datos { font-size:12px; text-transform:uppercase; letter-spacing:.18em; font-weight:700 }
+#lugar { display:flex; align-items:center; gap:17px; white-space:pre-wrap; text-shadow:0 1px 4px #000 }
+#lugar::before { content:""; width:42px; height:1px; background:currentColor }
+h1,h3,dialog h2 { font:400 clamp(68px,9vw,168px)/1.16 Bodoni,Georgia,serif; letter-spacing:-.065em }
+h1 { margin:.08em 0 0 -.04em }
+#ficha,.escribir { justify-self:start; display:inline-flex; align-items:center; gap:26px; border-bottom:1px solid; padding:7px 0; font-weight:600 }
+#ficha span,.escribir span { font:22px system-ui }
+#ficha:hover span,.escribir:hover span { transform:translate(3px,-3px) }
+.mandos { gap:12px; font-size:14px; font-variant-numeric:tabular-nums }
+.linea { width:clamp(55px,8vw,140px); height:1px; background:#fff6 }
+.linea::before { content:""; display:block; height:2px; background:white; transform:scaleX(var(--avance,.333)); transform-origin:left }
+.mandos button,form button { border:1px solid #fffb; border-radius:50%; width:54px; height:54px; font:26px/1 system-ui }
+#anterior { margin-left:20px }
+.mandos button:hover,.contacto:hover { text-shadow:none; background:var(--papel); color:var(--tinta); text-decoration:none }
+#estudio,#contacto { display:grid; grid-template-columns:1fr 3fr; padding:clamp(62px,9vw,135px) var(--margen); gap:22px }
+#estudio h2,#contacto h2 { padding-top:14px }
+h3 { font-size:clamp(44px,5.6vw,100px); max-width:19ch; text-wrap:balance; margin-bottom:.5em }
+section:not(.galeria) p { font-size:clamp(16px,1.45vw,24px); max-width:58ch; margin:.9em 0 }
+#contacto,footer { background:var(--tinta); color:var(--papel) }
+footer { padding:24px var(--margen); flex-wrap:wrap; gap:14px 28px; border-top:1px solid #fff4; font-size:14px }
+footer span { margin-right:auto }
+dialog { width:min(92%,620px); border:none; color:inherit; background:var(--papel); padding:clamp(22px,4vw,46px) }
+dialog::backdrop { background:#100a06a8; backdrop-filter:blur(6px) }
+body:has(dialog[open]) { overflow:hidden }
+form { justify-content:space-between; gap:12px; margin-bottom:24px }
+form button { flex:none; width:42px; height:42px; border-color:#221f1b55 }
+dialog h2 { font-size:clamp(34px,5vw,50px) }
+.lista button { display:flex; gap:4%; align-items:center; width:100%; padding:16px 0; border-top:1px solid #0003; font-size:clamp(16px,2vw,22px) }
+.lista button:hover { color:#9a4824 }
+.lista img { width:26% }
+.lista small { margin-left:auto; font-size:13px }
+.mini { display:block; width:100% }
+.datos { margin:20px 0 12px; letter-spacing:.07em; color:#864322 }
+@media(max-width:680px) {
+  .galeria { min-height:max(540px,100svh); padding-bottom:32px }
+  .foto { object-position:57% center }
+  .firma { font-size:26px; gap:5px }
+  .firma img { width:32px }
+  .firma small { font-size:6px }
+  nav { font-size:13px; gap:16px }
+  nav .contacto { border:none; padding:10px 0 }
+  .contacto span,#indice svg { display:none }
+  h1 { font-size:clamp(44px,14vw,90px) }
+  .inferior { display:block }
+  #lugar { font-size:10px; gap:9px; letter-spacing:.11em }
+  #lugar::before { width:20px }
+  #ficha { margin:10px 0 42px }
+  .mandos button { width:46px; height:46px }
+  .linea { width:auto; flex:1 }
+  #estudio,#contacto { grid-template-columns:1fr }
+  footer span { width:100% }
+}
+@media(max-width:370px) { nav { gap:10px; font-size:12px } .firma img { display:none } }
+@media(prefers-reduced-motion:no-preference) {
+  html { scroll-behavior:smooth }
+  .linea::before,button,.contacto,#ficha span,.escribir span { transition:.3s ease }
+}
