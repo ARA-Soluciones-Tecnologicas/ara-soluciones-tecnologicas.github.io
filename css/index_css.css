@@ -33,7 +33,6 @@
 
 .portada_enlaces,
 .portada_flecha,
-.muestra_barra,
 .demo span,
 .plan {
     display: flex;
@@ -59,54 +58,23 @@
 }
 .portada_flecha:hover { background: var(--texto-inverso) }
 
-/* La vista previa es un enlace aun sin JavaScript. */
-.muestra {
-    --retraso: 120ms;
-    position: relative;
-    width: min(100%, 36rem);
+.orbita {
+    --retraso: 100ms;
+    width: min(100%, 32rem);
     justify-self: center;
-    border: 1px solid #e1e9ff66;
-    border-radius: 1.25rem;
-    background: linear-gradient(150deg, #ffffff19, #0c204f80);
-    box-shadow: 0 2rem 4rem #08143950;
+    background: radial-gradient(closest-side, #83abff50, transparent);
+    pointer-events: none;
 }
-
-.muestra_barra {
-    padding: .85rem 1.25rem;
-    font-size: .95rem;
-    color: var(--texto-inverso);
+.orbita svg { display: block; width: 100% }
+.relieve { filter: drop-shadow(0 18px 15px #081d5a70) }
+@media (prefers-reduced-motion: no-preference) {
+    .satelite { animation: vuelta 20s linear infinite }
+    @keyframes vuelta { to { transform: rotate(360deg) } }
 }
-.muestra_barra img { width: 1.6rem }
-#numero { margin-left: auto }
-#vista { display: block; text-decoration: none; border-radius: 0 0 1.25rem 1.25rem }
-#vista img { width: 100% }
-#vista span {
-    display: flex;
-    align-items: center;
-    padding: 1rem 8rem 1rem 1.25rem;
-    min-height: 4.75rem;
-    font-size: clamp(1rem, 1.6vw, 1.25rem);
-    line-height: 1.2;
+@media (max-width: 859px) {
+    .orbita { width: min(78%, 21rem) }
+    .portada_composicion { gap: 1.25rem }
 }
-#vista:hover span { text-decoration: underline; text-underline-offset: .25em }
-.controles:not([hidden]) {
-    position: absolute;
-    right: 1rem;
-    bottom: 1rem;
-    display: flex;
-    gap: .55rem;
-}
-.controles button {
-    width: 2.75rem;
-    height: 2.75rem;
-    border-radius: 50%;
-    color: inherit;
-    border: 1px solid #fff9;
-    font: 1.35rem/1 system-ui, sans-serif;
-    background: transparent;
-    cursor: pointer;
-}
-.controles button:hover { background: var(--crema); color: var(--azul-profundo) }
 
 /* Objetivos y demos */
 #demos { scroll-margin-top: var(--alto-nav); padding-block: clamp(3rem, 6vw, 5.5rem) }
@@ -180,10 +148,8 @@
 @media (max-width: 460px) {
     .portada_enlaces { font-size: .9rem; gap: 1rem }
     .portada_flecha { padding: .75rem .85rem; gap: .5rem }
-    #vista span { padding-inline: .9rem 7.3rem }
-    .controles:not([hidden]) { right: .65rem }
 }
 @media (prefers-reduced-motion: no-preference) {
-    .demo img, .demo span, .controles button, .portada_flecha { transition: transform .28s var(--entrada), background-color .28s ease, color .28s ease }
+    .demo img, .demo span, .portada_flecha { transition: transform .28s var(--entrada), background-color .28s ease, color .28s ease }
     .demo:hover img { transform: scale(1.035) }
 }

@@ -86,3 +86,6 @@ dialog h2 { font-size:clamp(34px,5vw,50px) }
   html { scroll-behavior:smooth }
   .linea::before,button,.contacto,#ficha span,.escribir span { transition:.3s ease }
 }
+
+.firma-ara { display:inline-flex; align-items:center; gap:10px; min-height:44px }
+.firma-ara img { flex:none }

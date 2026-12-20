@@ -90,3 +90,6 @@ li span { white-space:nowrap }
   .calculadora { animation:entrada .65s ease-out }
   @keyframes entrada { from { opacity:.25; transform:translateY(18px) rotate(3deg) } }
 }
+
+.firma-ara { display:inline-flex; align-items:center; gap:10px; min-height:44px }
+.firma-ara img { flex:none }

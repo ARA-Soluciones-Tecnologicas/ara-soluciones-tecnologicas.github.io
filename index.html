@@ -8,7 +8,6 @@
     <link rel="icon" href="Recursos/assets/Isotipo.svg" type="image/svg+xml">
     <link rel="stylesheet" href="css/sitio.css">
     <link rel="stylesheet" href="css/index_css.css">
-    <script defer src="demos.js"></script>
 </head>
 <body>
     <header id="portada" class="portada fondo-ara">
@@ -18,25 +17,43 @@
                 <h1>Soluciones<br>tecnológicas<span>.</span></h1>
                 <p>Aquí empieza tu próxima página web.</p>
                 <div class="portada_enlaces">
-                    <a href="#demos" class="portada_flecha">Explorar las 3 demos <span aria-hidden="true">↓</span></a>
+                    <a href="#demos" class="portada_flecha">Explorar servicios <span aria-hidden="true">↓</span></a>
                     <a href="paquetes.html#paquetes">Ver paquetes <span aria-hidden="true">↗</span></a>
                 </div>
             </div>
-            <section class="muestra entrada" aria-label="Vista previa de las demos">
-                <div class="muestra_barra">
-                    <img src="Recursos/assets/Isotipo.svg" alt="" width="424" height="336">
-                    <span>Diseño web a medida</span>
-                    <span id="numero">01 / 03</span>
-                </div>
-                <a id="vista" href="demos/arquitectura/index.html">
-                    <img src="Recursos/linde.webp" alt="" width="960" height="600">
-                    <span aria-live="polite">Linde Arquitectura ↗</span>
-                </a>
-                <div class="controles" hidden>
-                    <button type="button" aria-label="Demo anterior">←</button>
-                    <button type="button" aria-label="Demo siguiente">→</button>
-                </div>
-            </section>
+            <div class="orbita entrada" aria-hidden="true">
+                <svg viewBox="0 0 600 550" fill="none">
+                    <defs>
+                        <path id="simbolo" fill-rule="evenodd" d="M492 182L668 518H613L582 456H430L406 518H358L390 437L249 518L330 390L244 312H369ZM485 266L560 412H424Z"/>
+                        <linearGradient id="brillo" x2=".35" y2="1">
+                            <stop stop-color="#fff"/>
+                            <stop offset=".64" stop-color="#fffbf6"/>
+                            <stop offset="1" stop-color="#c2d6ff"/>
+                        </linearGradient>
+                        <path id="destello" d="M0-15Q1-1 13 0Q1 1 0 15Q-1 1-13 0Q-1-1 0-15" fill="white"/>
+                    </defs>
+                    <g stroke="#bcd6ff" transform="translate(300 275)">
+                        <circle r="226" opacity=".28"/>
+                        <circle r="243" stroke-dasharray="1 10" stroke-width="2" opacity=".55"/>
+                        <g transform="rotate(-29) scale(1 .43)">
+                            <circle r="315" opacity=".65" stroke-width="2"/>
+                            <g class="satelite">
+                                <circle cx="315" r="9" fill="white" stroke="#a0d9ff" stroke-width="4" transform="scale(1 2.33)"/>
+                            </g>
+                        </g>
+                    </g>
+                    <g transform="translate(-43 -10) scale(.74)" class="relieve">
+                        <use href="#simbolo" x="-31" y="36" stroke="#afceff" stroke-width="2" opacity=".4"/>
+                        <use href="#simbolo" x="-20" y="23" stroke="#cde2ff" stroke-width="2" opacity=".7"/>
+                        <use href="#simbolo" x="-10" y="12" fill="#729df4"/>
+                        <use href="#simbolo" fill="url(#brillo)"/>
+                    </g>
+                    <use href="#destello" x="158" y="99"/>
+                    <use href="#destello" x="501" y="379"/>
+                    <use href="#destello" transform="translate(519 364) scale(.45)"/>
+                    <circle cx="97" cy="374" r="4" fill="#ddecff"/>
+                </svg>
+            </div>
         </div>
     </header>
     <div id="servicios">
